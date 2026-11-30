@@ -1,0 +1,9 @@
+[
+  {
+    "elo_estimate": 0.0,
+    "model_step": 3120,
+    "description": "50% win rate vs random-mover baseline over 20 games",
+    "checkpoint_path": "ai/checkpoints/latest.pt",
+    "timestamp": 1796066005.8393295
+  }
+]
