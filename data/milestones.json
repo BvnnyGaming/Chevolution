@@ -5,5 +5,12 @@
     "description": "50% win rate vs random-mover baseline over 20 games",
     "checkpoint_path": "ai/checkpoints/latest.pt",
     "timestamp": 1796066005.8393295
+  },
+  {
+    "elo_estimate": -70.43649554252625,
+    "model_step": 5520,
+    "description": "40% win rate vs random-mover baseline over 20 games",
+    "checkpoint_path": "ai/checkpoints/latest.pt",
+    "timestamp": 1796238653.5407631
   }
 ]
